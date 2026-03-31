@@ -1,4 +1,4 @@
-## ⌚ Smart Wrist Band — Autonomous Safety & Health Monitoring System
+##  Smart Wrist Band — Autonomous Safety & Health Monitoring System
 
 > Wearable IoT system for fall detection, health monitoring, and real-time emergency alerts.
 
